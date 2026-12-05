@@ -1,0 +1,4 @@
+{
+ "_leia": "Conquistas de cada projeto. data = AAAA-MM-DD; projeto = id do projeto; tipo = premio | reconhecimento | marco.",
+ "marcos": [ { "data": "2027-01-02", "projeto": "loja", "tipo": "marco", "titulo": "Exemplo: primeira venda", "texto": "Troque pelas suas conquistas." } ]
+}

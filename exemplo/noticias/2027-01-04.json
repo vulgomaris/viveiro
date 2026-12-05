@@ -1,0 +1,6 @@
+{
+  "data": "2027-01-04",
+  "noticias": [
+    { "titulo": "Exemplo de notícia do dia", "resumo": "Um agente pesquisa e grava este arquivo; o Viveiro mostra o mais novo da pasta.", "fonte": "exemplo.com", "porque": "Por que importa para você.", "link": "https://example.com" }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+ "_leia": "Links e materiais de cada projeto. A chave é o id do projeto (PROJ na página). 'pasta' = pasta do projeto dentro da raiz (botão Abrir no VS Code); 'arquivo' = caminho dentro da raiz; 'url' abre direto.",
+ "loja": { "pasta": "loja", "links": [ { "nome": "Site da loja", "url": "https://example.com" } ] }
+}

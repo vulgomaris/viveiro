@@ -1,0 +1,8 @@
+{
+ "_leia": "Custos do mês. 'venc': {todoMes: true} ou {mes: 1-12, ano?}. 'conta': entra na soma por mês. 'p' = projeto (ou Compartilhado).",
+ "custos": [
+  {"n": "Claude (Pro)", "p": "Compartilhado", "rec": "Mensal", "quando": "todo dia 1", "prox": "—", "v": 110, "mes": 110, "st": "Ativo", "conta": true, "venc": {"todoMes": true}},
+  {"n": "Domínio do site", "p": "Loja Online", "rec": "Anual", "quando": "janeiro", "prox": "—", "v": 60, "mes": 5, "st": "Ativo", "conta": true, "venc": {"mes": 1}}
+ ],
+ "anuncios": []
+}
